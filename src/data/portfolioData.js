@@ -62,32 +62,32 @@ export const projects = [
   color: 'yellow',
   url: 'https://github.com/surojit-tnt/Appointment-Booking-Agent'
 },
-  {
-    number: '02',
-    category: 'Web application',
-    status: 'Live product',
-    title: 'Project Two — Data Platform',
-    description:
-      'Show how you turned a complex workflow into a clear, reliable experience for its users.',
-    tags: ['Frontend', 'Data visualization', 'Your tool'],
-    metric: 'Add a meaningful outcome',
-    artwork: 'analytics',
-    color: 'blue',
-    url: 'https://www.linkedin.com/in/surojit-tanti-859b17337',
-  },
-  {
-    number: '03',
-    category: 'Creative technology',
-    status: 'Prototype',
-    title: 'Project Three — Interactive Studio',
-    description:
-      'Highlight an experiment, prototype, or collaboration that shows how you like to work.',
-    tags: ['Interaction', 'WebGL', 'Your tool'],
-    metric: 'Add a meaningful outcome',
-    artwork: 'spatial',
-    color: 'red',
-    url: 'https://github.com/surojit-tnt',
-  },
+  // {
+  //   number: '02',
+  //   category: 'Web application',
+  //   status: 'Live product',
+  //   title: 'Project Two — Data Platform',
+  //   description:
+  //     'Show how you turned a complex workflow into a clear, reliable experience for its users.',
+  //   tags: ['Frontend', 'Data visualization', 'Your tool'],
+  //   metric: 'Add a meaningful outcome',
+  //   artwork: 'analytics',
+  //   color: 'blue',
+  //   url: 'https://www.linkedin.com/in/surojit-tanti-859b17337',
+  // },
+  // {
+  //   number: '03',
+  //   category: 'Creative technology',
+  //   status: 'Prototype',
+  //   title: 'Project Three — Interactive Studio',
+  //   description:
+  //     'Highlight an experiment, prototype, or collaboration that shows how you like to work.',
+  //   tags: ['Interaction', 'WebGL', 'Your tool'],
+  //   metric: 'Add a meaningful outcome',
+  //   artwork: 'spatial',
+  //   color: 'red',
+  //   url: 'https://github.com/surojit-tnt',
+  // },
 ]
 
 // Point these to your real social profiles when you are ready to publish.
