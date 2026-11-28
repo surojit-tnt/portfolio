@@ -20,9 +20,9 @@ export const experience = [
     role: 'Backend Engineer',
     company: 'ITSDELIGH',
     summary:
-      'I have experience in Typescript, who you work with, and the difference your work makes.',
+      'I have experience in Typescript-NodeJs-Python, working with backend APIs and testing those using Postman also testing client and API interactions, Playwright andd other testing tools, collaborating with my team and learning by exchaning knowledgee.',
     impact: 'Add a result',
-    focus: ['Your skill', 'Your process', 'Your impact'],
+    focus: ['Node Js','Typescript','Playwright','Testing','Team-Work', 'Leadership'],
     color: 'yellow',
   },
   // {
@@ -50,19 +50,18 @@ export const experience = [
 // Each project card is a link. Replace the example.com URL with your live project,
 // case study, GitHub repository, or demo link; edit the text and tags to match.
 export const projects = [
-  {
-    number: '01',
-    category: 'Product design',
-    status: 'Case study',
-    title: 'Project One — Product Dashboard',
-    description:
-      'Introduce the project, explain the problem it solves, and describe your role in making it.',
-    tags: ['Product design', 'React', 'Redis'],
-    metric: 'Add a meaningful outcome',
-    artwork: 'workflow',
-    color: 'yellow',
-    url: 'https://www.linkedin.com/in/surojit-tanti-859b17337',
-  },
+{
+  number: '01',
+  category: 'AI Voice Agent',
+  status: 'Case study',
+  title: 'AI Doctor Appointment Assistant',
+  description: 'Built a real-time conversational AI assistant that allows users to interact through voice, communicate naturally, and get assistance with doctor appointment requests without traditional form-based interactions.',
+  tags: ['Python', 'FastAPI', 'React.js', 'WebSockets', 'ElevenLabs STT', 'ElevenLabs TTS', 'Pipecat'],
+  metric: 'Real-time two-way voice interaction',
+  artwork: 'workflow',
+  color: 'yellow',
+  url: 'https://github.com/surojit-tnt/Appointment-Booking-Agent'
+},
   {
     number: '02',
     category: 'Web application',
@@ -100,6 +99,7 @@ export const socialLinks = [
 export const Links = {
   linkedin: 'https://www.linkedin.com/in/surojit-tanti-859b17337',
   github: 'https://github.com/surojit-tnt',
-  leetcode:"https://leetcode.com/u/surojit_tnt/"
+  leetcode:"https://leetcode.com/u/surojit_tnt/",
+  insta:""
 
 }

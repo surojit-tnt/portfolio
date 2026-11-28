@@ -15,6 +15,7 @@ const Socials = () => {
             <Socialicons url={Links.linkedin}  pic={linkedin} name="Linkedin"/>
             <Socialicons url={Links.github } name="Github"  pic={github} />
             <Socialicons url={Links.leetcode } name="Leetcode"  pic={leet} />
+            
         
         </div>
     </section>
