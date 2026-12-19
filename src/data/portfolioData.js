@@ -56,7 +56,7 @@ export const projects = [
   status: 'Case study',
   title: 'AI Doctor Appointment Assistant',
   description: 'Built a real-time conversational AI assistant that allows users to interact through voice, communicate naturally, and get assistance with doctor appointment requests without traditional form-based interactions.',
-  tags: ['Python', 'FastAPI', 'React.js', 'WebSockets', 'ElevenLabs STT', 'ElevenLabs TTS', 'Pipecat'],
+  tags: ['Python', 'FastAPI', 'React.js', 'WebSockets', 'ElevenLabs STT/TTS', 'Pipecat'],
   metric: 'Real-time two-way voice interaction',
   artwork: 'workflow',
   color: 'yellow',
